@@ -19,6 +19,7 @@
   - 관리자 - 전체 DB 데이터 CRUD 기능
   - **플러터 모바일 앱**
 - **Notion**: [프로젝트 상세 보고서](https://www.notion.so/Project3-Team-CGV-3-2a15547a5bd58194b4c4f0c79411aeba)
+- **Notion**: [프로젝트 시연 영상](https://app.notion.com/p/2a15547a5bd581f5afc0c77222e5bd50)
 
 <br>
 
